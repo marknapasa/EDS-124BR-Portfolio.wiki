@@ -24,3 +24,10 @@ link here: [Scratch Code Explanation](https://youtu.be/dKapO8CyEWY)
 Video explanation of snap program "Mouse draws an octagon"
 
 link here: [Snap Code Explanation Video](https://youtu.be/YQ82TZkG_yM)
+
+
+***
+
+Video explanation of snap program "Monkey Catches Bananas"
+
+link here: [Snap Code Explanation Video](https://youtu.be/g7Mc8VeWMWM)
