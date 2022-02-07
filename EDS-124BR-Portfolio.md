@@ -16,12 +16,6 @@ link here: [Scratch Code Explanation](https://youtu.be/dKapO8CyEWY)
 
 ***
 
-Video explanation of snap program "Catch the Soccer Ball"
-
-link here: [Snap Code Explanation](https://youtu.be/Ip6qMNAmRuw)
-
-***
-
 Video explanation of Scratch program "Dragon Events"
 
 link here: [Scratch Code Explanation](https://youtu.be/YIJ5fxzlIeE)
@@ -43,3 +37,11 @@ link here: [Snap Code Explanation Video](https://youtu.be/g7Mc8VeWMWM)
 Video explanation of snap program "Draw a triangle, square, and pentagon"
 
 link here: [Snap Code Explanation Video](https://youtu.be/6-PqZ9Ssuis)
+
+***
+
+Video explanation of snap program "Catch the Soccer Ball"
+
+link here: [Snap Code Explanation](https://youtu.be/Ip6qMNAmRuw)
+
+***
