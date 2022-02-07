@@ -20,9 +20,13 @@ Video explanation of snap program "Catch the Soccer Ball"
 
 link here: [Snap Code Explanation](https://youtu.be/Ip6qMNAmRuw)
 
+***
+
 Video explanation of Scratch program "Dragon Events"
 
 link here: [Scratch Code Explanation](https://youtu.be/YIJ5fxzlIeE)
+
+***
 
 Video explanation of snap program "Mouse draws an octagon"
 
