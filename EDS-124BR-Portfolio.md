@@ -20,6 +20,8 @@ Video explanation of snap program "Ball and Target"
 
 link here: [Snap Code Explanation](https://youtu.be/rnBtV15zxWY)
 
+***
+
 Video explanation of Scratch program "Dragon Events"
 
 link here: [Scratch Code Explanation](https://youtu.be/YIJ5fxzlIeE)
@@ -49,3 +51,7 @@ Video explanation of snap program "Catch the Soccer Ball"
 link here: [Snap Code Explanation](https://youtu.be/Ip6qMNAmRuw)
 
 ***
+
+Video explanation of snap program "Norman Goes Swimming"
+
+link here: [Snap Code Explanation](https://youtu.be/1Wu76ck2T7c)
