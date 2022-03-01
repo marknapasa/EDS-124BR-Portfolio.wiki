@@ -55,3 +55,10 @@ link here: [Snap Code Explanation](https://youtu.be/Ip6qMNAmRuw)
 Video explanation of snap program "Norman Goes Swimming"
 
 link here: [Snap Code Explanation](https://youtu.be/1Wu76ck2T7c)
+
+*** 
+
+Video explanation of snap program "Find the Treasure"
+
+link here: [Snap Code Explanation](https://youtu.be/08BF6tVlDL8)
+
