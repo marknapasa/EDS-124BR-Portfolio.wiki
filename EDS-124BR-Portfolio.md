@@ -62,7 +62,7 @@ Video explanation of snap program "Find the Treasure"
 
 link here: [Snap Code Explanation](https://youtu.be/08BF6tVlDL8)
 
-**
+***
 
 Video explanation of snap program "Draw Some Scenery"
 
