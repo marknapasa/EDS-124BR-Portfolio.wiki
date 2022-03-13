@@ -67,3 +67,9 @@ link here: [Snap Code Explanation](https://youtu.be/08BF6tVlDL8)
 Video explanation of snap program "Draw Some Scenery"
 
 link here: [Snap Code Explanation](https://youtu.be/4_3TAl7bF1c)
+
+*** 
+
+Video explanation of snap program "Find Countries that Start with a Certain Letter" 
+
+link here: [Snap Code Explanation](https://youtu.be/K2_PnujB5bE)
